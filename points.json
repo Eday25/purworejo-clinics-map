@@ -1,0 +1,310 @@
+[
+ {
+  "lat": -7.7159432,
+  "lon": 109.9140015,
+  "name": "Puskesmas Kutoarjo",
+  "kind": "puskesmas",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.6386904,
+  "lon": 110.0519321,
+  "name": "UPT Puskesmas Kecamatan Bener",
+  "kind": "puskesmas",
+  "amenity": "clinic"
+ },
+ {
+  "lat": -7.7253775,
+  "lon": 110.0276045,
+  "name": "Puskesmas Cangkrep",
+  "kind": "puskesmas",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7186197,
+  "lon": 109.9126486,
+  "name": "Rumah Sakit Palang Biru Kutoarjo",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7198624,
+  "lon": 109.9123213,
+  "name": "RS PKU Muhammadiyah Kutoarjo",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7163856,
+  "lon": 110.0059267,
+  "name": "Rumah Sakit DKT tentara",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7195452,
+  "lon": 109.9131075,
+  "name": "Susteran ADM",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7195452,
+  "lon": 109.9131075,
+  "name": "Rumah Sakit Palang Biru Kutoarjo",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.718902,
+  "lon": 109.9966824,
+  "name": "Saras Husada General Hospital",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7101015,
+  "lon": 110.0161728,
+  "name": "Puskesmas Purworejo",
+  "kind": "puskesmas",
+  "amenity": "clinic"
+ },
+ {
+  "lat": -7.7125645,
+  "lon": 110.0075849,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7175825,
+  "lon": 110.0038215,
+  "name": "Rumah Sakit Bersalin Ibu dan Anak (RSBIA) Kasih Ibu",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7150455,
+  "lon": 110.0144554,
+  "name": "Rumah Sakit Panti Waluyo",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.5446259,
+  "lon": 110.0380789,
+  "name": "PKD Ngasinan",
+  "kind": "named",
+  "amenity": "clinic"
+ },
+ {
+  "lat": -7.682103,
+  "lon": 110.0357628,
+  "name": "Rumah Sakit Islam Pureworejo",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7248867,
+  "lon": 110.0258598,
+  "name": "Rumah Sakit Budi Sehat",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7253483,
+  "lon": 110.0276333,
+  "name": "Puskesmas",
+  "kind": "puskesmas",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7031305,
+  "lon": 110.0016888,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7097341,
+  "lon": 110.0097721,
+  "name": "Rumah Sakit Umum Aisyiyah Purworejo",
+  "kind": "named",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7565571,
+  "lon": 109.9723811,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7759914,
+  "lon": 109.9070923,
+  "name": "Puskesmas Grabag",
+  "kind": "puskesmas",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.6781639,
+  "lon": 109.9797468,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.721655,
+  "lon": 110.0237388,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7189758,
+  "lon": 110.024613,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7165285,
+  "lon": 110.0258712,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.6639792,
+  "lon": 110.0388025,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.6865178,
+  "lon": 110.0332322,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7406092,
+  "lon": 109.9955528,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.6781084,
+  "lon": 109.9775664,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7362198,
+  "lon": 110.030203,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.715421,
+  "lon": 110.0191329,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7200461,
+  "lon": 109.9733157,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7476964,
+  "lon": 109.877859,
+  "name": "Puskesmas Sruwohrejo",
+  "kind": "puskesmas",
+  "amenity": "clinic"
+ },
+ {
+  "lat": -7.752495,
+  "lon": 109.8486541,
+  "name": "Puskesmas Pembantu Butuh II Kedung sri",
+  "kind": "puskesmas",
+  "amenity": "clinic"
+ },
+ {
+  "lat": -7.7137656,
+  "lon": 110.0049249,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7197758,
+  "lon": 110.0008857,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7130925,
+  "lon": 110.0256428,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7144523,
+  "lon": 110.0160054,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7140525,
+  "lon": 110.0166351,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7079936,
+  "lon": 110.0201208,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7188846,
+  "lon": 109.9968032,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7315957,
+  "lon": 110.0015636,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.7164079,
+  "lon": 110.0268803,
+  "name": "",
+  "kind": "unnamed",
+  "amenity": "hospital"
+ },
+ {
+  "lat": -7.8822708,
+  "lon": 110.0361503,
+  "name": "POLINDES",
+  "kind": "named",
+  "amenity": "hospital"
+ }
+]
